@@ -8,8 +8,7 @@ import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
 @ConfigurationPropertiesScan
 public class LiftcompanionApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(LiftcompanionApplication.class, args);
-	}
-
+  public static void main(String[] args) {
+    SpringApplication.run(LiftcompanionApplication.class, args);
+  }
 }
